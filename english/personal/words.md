@@ -61,3 +61,5 @@ She's a scientist.
 turn something/someone down - to refuse and offer or request.
 
 He offered her a trip to Australia but she turned it down.
+
+acquisition - nabytek
